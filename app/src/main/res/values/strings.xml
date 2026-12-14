@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chess Engine</string>
+    <string name="tagline">Catur buatan sendiri, dari nol</string>
+
+    <string name="vs_bot">Main vs Bot</string>
+    <string name="two_player">Main 2 Pemain</string>
+    <string name="continue_game">Lanjutkan Game</string>
+    <string name="settings">Pengaturan</string>
+    <string name="bot_level">Level Bot</string>
+
+    <string name="level_easy">Mudah</string>
+    <string name="level_medium">Sedang</string>
+    <string name="level_hard">Sulit</string>
+    <string name="level_expert">Expert</string>
+
+    <string name="no_saved_game">Tidak ada game tersimpan</string>
+
+    <string name="white_turn">Giliran Putih</string>
+    <string name="black_turn">Giliran Hitam</string>
+    <string name="check_indicator">Skak!</string>
+    <string name="bot_thinking">Bot sedang berpikir…</string>
+
+    <string name="new_game">Game Baru</string>
+    <string name="flip_board">Putar Papan</string>
+    <string name="resign">Menyerah</string>
+
+    <string name="resign_title">Menyerah?</string>
+    <string name="resign_message">Yakin ingin mengakhiri game ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    <string name="checkmate_title">Skakmat!</string>
+    <string name="draw_title">Remis</string>
+    <string name="white_wins">Putih menang</string>
+    <string name="black_wins">Hitam menang</string>
+    <string name="draw_stalemate">Buntu (stalemate)</string>
+    <string name="draw_fifty_move">Aturan 50 langkah</string>
+    <string name="draw_repetition">Repetisi posisi 3x</string>
+    <string name="draw_material">Material tidak cukup untuk mat</string>
+    <string name="back_to_menu">Kembali ke Menu</string>
+
+    <string name="choose_promotion">Pilih bidak promosi</string>
+    <string name="piece_queen">Menteri</string>
+    <string name="piece_rook">Benteng</string>
+    <string name="piece_bishop">Gajah</string>
+    <string name="piece_knight">Kuda</string>
+
+    <string name="setting_sound">Efek suara</string>
+    <string name="setting_hints">Highlight langkah valid</string>
+</resources>
